@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@theme {
+  --color-purple: #6B3F69;
+  --color-yellow: #FFA239;
+  --color-pink: #DDC3C3;
+  --color-lavender: #A376A2;
+  --font-display: "Playfair Display", serif;
+  --font-body: "Josefin Sans", sans-serif;
+}
